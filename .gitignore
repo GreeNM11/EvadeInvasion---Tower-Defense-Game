@@ -1,0 +1,28 @@
+# Compiled binaries
+[Bb]inaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.xcodeproj
+
+# Ignore log and backup files
+*.log
+*.tlog
+*.tmp
+*.bak
+
+# Ignore config backups
+Config/*.ini
+!Config/Default*.ini  # keep default configs
+
+# Ignore generated project files
+*.VC.db
+*.VC.opendb
+*.sln
+*.xcodeproj
