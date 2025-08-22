@@ -2,7 +2,7 @@
 
 A tower defense game built in **Unreal Engine 5** where the player can run around, build turrets, and defend against waves of enemies.  
 
-```**Current state: Demo, only tutorial**```
+**Current state: Demo, only tutorial**
 
 I was inspired to making the game like PvE league of legends and BTD6 where there are lanes with towers you must defend while having to survive yourself.
 
