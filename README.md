@@ -43,15 +43,20 @@ https://github.com/user-attachments/assets/190b3687-0a9e-4473-beb4-36221edb663f
 
 ---
 
-## Skills Learned
+## **Skills Learned**
 1. UE5 C++ blueprint usage and learning how to navigate the engine with countless features
 2. UE5's 3D modeling with textures, pivot points/attachments, rotations (gun spinning), and collision/interactions to other meshes
 and implementation of classes into models (parent class turret base, child - machine gun, rocket turret)
 3. Object & memory allocation/management with meshes, controllers, and directors
 
-**Takeaways:** Unreal engine 5 was a major learning curve compared to my first game (Spacer rogue-like in python & pygame) as going into a fully featured engine with 3D models.
-I learned/implemented a lot of event based functions and was focused as a learning based project to experience being a game developer.
-I had a lot of fun with this and learning the capabilities of this insane tool of UE5, I probably only have learned 5-10% of its features.
+Note: As my 2nd game demo that I've attempted, I was able to keep in mind mistakes from my 2D pygame project with a cleaner organization of files and classes. However,
+it was still very messy with meshes, controllers, and blueprints still kinda all over the place. It was very fun designing the turrets and learning 3D model creation and 
+learning all the UE5 tools and specific functions. But the project became more stagnent, where I mainly had to focused on just learning the engine. I most likely won't work on this more as majority of the time spent is learning UE5 specifics that became less tailored to my interest as a dev.
+
+**Takeaways: ** 
+1. Unreal engine 5 was a major learning curve compared to my first game (Spacer rogue-like in python & pygame) as going into a fully featured engine with 3D models.
+2. I learned/implemented a lot of event based functions and was focused as a learning based project to experience being a game developer.
+3. I had a lot of fun with this and learning the capabilities of this insane tool of UE5, I probably only have learned 5-10% of its features.
 
 ---
 
